@@ -1,0 +1,75 @@
+<main>
+  <section id="section-banner">
+    <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+      <div class="carousel-inner">
+       <div class="carousel-item active">
+         <img src="./assets/imagens/banner1.PNG" class="d-block w-100" alt="...">
+       </div>
+       <div class="carousel-item">
+         <img src="./assets/imagens/banner2.PNG" class="d-block w-100" alt="...">
+       </div>
+       <div class="carousel-item">
+         <img src="./assets/imagens/banner3.PNG" class="d-block w-100" alt="...">
+       </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <h2 style="text-align: center;">Jogos em Promoção</h2>
+
+  <mat-grid-list cols="3" rowHeight="2:2" style="padding-top: 100px; padding-left: 200px; padding-right: 200px;">
+    <mat-grid-tile>
+      <mat-card class="example-card" style="width: 300px; height: 350px;">
+        <img mat-card-image src="./assets/imagens/jogo1.PNG" alt="Photo of a Shiba Inu">
+        <mat-card-content>
+          <p>
+            Jogo 1
+            <br>
+            R$ 200,00
+          </p>
+        </mat-card-content>
+        <mat-card-actions style="display: flex; justify-content: center;">
+          <button mat-raised-button color="primary">COMPRAR</button>
+        </mat-card-actions>
+      </mat-card>
+    </mat-grid-tile>
+    <mat-grid-tile>
+      <mat-card class="example-card" style="width: 300px; height: 350px;">
+        <img mat-card-image src="./assets/imagens/jogo2.PNG" alt="Photo of a Shiba Inu">
+        <mat-card-content>
+          <p>
+            Jogo 2
+            <br>
+            R$ 300,00
+          </p>
+        </mat-card-content>
+        <mat-card-actions style="display: flex; justify-content: center;">
+          <button mat-raised-button color="primary">COMPRAR</button>
+        </mat-card-actions>
+      </mat-card>
+    </mat-grid-tile>
+    <mat-grid-tile>
+      <mat-card class="example-card" style="width: 300px; height: 350px;">
+        <img mat-card-image src="./assets/imagens/jogo3.PNG" alt="Photo of a Shiba Inu">
+        <mat-card-content>
+          <p>
+            Jogo 3
+            <br>
+            R$ 250,00
+          </p>
+        </mat-card-content>
+        <mat-card-actions style="display: flex; justify-content: center;">
+          <button mat-raised-button color="primary">COMPRAR</button>
+        </mat-card-actions>
+      </mat-card>
+    </mat-grid-tile>
+  </mat-grid-list>
+</main>
