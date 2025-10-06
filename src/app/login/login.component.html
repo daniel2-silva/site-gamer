@@ -2,13 +2,13 @@
     <section id="section-login">
         <h2>Login de Usuario</h2>
         <form class="row g-3">
-            <label for="staticEmail2" class="visually-hidden">Email</label>
-            <input type="text" class="form-control" id="staticUsuario2" placeholder="email@example.com">
+            <label for="id-usuario" class="visually-hidden">Usuário</label>
+            <input type="text" name="usuario" [(ngModel)]="usuario" class="form-control" id="id-usuario" placeholder="email@example.com">
             <br>
-            <label for="inputPassword2" class="visually-hidden">Senha</label>
-            <input type="password" class="form-control" id="inputPassword2" placeholder="Senha">
+            <label for="id-senha" class="visually-hidden">Senha</label>
+            <input type="password" name="senha" [(ngModel)]="senha"class="form-control" id="id-senha" placeholder="Senha">
             <br>
-            <button type="submit" class="btn btn-primary mb-3">Confirmar identidade</button>
+            <button type="submit" class="btn btn-primary mb-3"(click)="fazerLogin()">Confirmar identidade</button>
         </form>
     </section>
 </main>

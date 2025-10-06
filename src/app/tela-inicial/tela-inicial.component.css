@@ -1,6 +1,4 @@
-main {
-    min-height: 600px; 
-}
+
 #section-banner {
     min-height: 400px;
 }
@@ -17,15 +15,17 @@ h2 {
 
 .example-card {
     max-width: 400px; 
+    color: white;
 }
 
 .example-header-image {
     background-image: url('https://material.angular.io/assets/img/examples/shiba1.jpg');
-    background-size: auto;
+    background-size: cover;
 }
 
 mat-grid-list {
-    margin: 10px 0px;
+    margin-top: 10px;
+    margin-bottom: 10px;
 }
 
 mat-grid-tile {
@@ -44,7 +44,7 @@ mat-card-actions {
     justify-content: space-around;
 }
 
-mat-card-actions p {
+mat-card-actions p{
     color: red;
     font-size: 30px;
 }
